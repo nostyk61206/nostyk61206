@@ -52,7 +52,7 @@ Aspiring **System Administrator** and **SOC Analyst (Blue Team)** currently seek
 - **[PCAP Network Forensics](https://github.com/nostyk61206/pcap-network-forensics)** — SOC triage and network forensics tool (`Python`, `dpkt`, `Pandas`, `Streamlit`, `Plotly`, `GeoIP2`) that parses `.pcap`/`.pcapng` files, performs TCP stream reassembly, detects port scans, floods, web anomalies, DNS tunneling, and suspicious TLS SNI, and exports standalone PDF/HTML reports (processing 400,000+ packets in under 15 seconds).
 - **Enterprise WAF / WAAP with OWASP Coraza** — *Private — source available on request (thesis project)*
   - Multi-container defensive gateway built with `Caddy v2`, `OWASP Coraza v3`, `OWASP CRS v4`, a custom Go middleware (`waap_guard` for JWT HS256 verification, token-bucket rate limiting, and outbound PII masking), and `Grafana + Loki + Promtail` SOC monitoring.
-  - Verified on an automated benchmark suite: **100% block rate** on Web (**12/12**) and API (**12/12**) test vectors, **0% false positives** on the tuned business-traffic set, and **+4.18 ms** latency overhead at **685.3 RPS** over HTTP.
+  - Verified on an automated benchmark suite (small, self-written): **24/24** attack cases protected (Web **12/12**, API **12/12**), false positives **0/6** on the tuning set, **1/6** on a separate hold-out set and **1/300** on everyday Vietnamese texts, and **+4.62 ms** mean latency overhead at **690.6 RPS** over HTTP.
 
 ---
 
